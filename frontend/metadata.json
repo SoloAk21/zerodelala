@@ -1,0 +1,6 @@
+{
+  "name": "Zero Delala - Direct Property Marketplace",
+  "description": "Zero Commission Direct Property Marketplace for Ethiopia (Addis Ababa). Search, post, map, and transact properties directly without agent commissions.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
